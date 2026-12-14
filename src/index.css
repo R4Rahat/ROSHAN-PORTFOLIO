@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Anton", "Arial Black", sans-serif;
+  --font-script: "Great Vibes", cursive;
+  --font-body: "Manrope", "Segoe UI", sans-serif;
+
+  --color-ink: #0a0a0a;
+  --color-coal: #131313;
+  --color-gold: #ffa31a;
+  --color-goldsoft: #ffc44d;
+  --color-paper: #f4f1ea;
+  --animate-marquee: marquee 28s linear infinite;
+  --animate-float: float 5s ease-in-out infinite alternate;
+  --animate-drift: drift 16s ease-in-out infinite alternate;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0a0a0a;
+  color: #f5f2ea;
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+/* Crumpled black-paper texture, like the reference slides */
+.crumpled {
+  background-color: #0b0b0b;
+  background-image:
+    radial-gradient(ellipse 90% 60% at 15% 0%, rgba(255, 255, 255, 0.09), transparent 55%),
+    radial-gradient(ellipse 70% 55% at 90% 20%, rgba(255, 163, 26, 0.05), transparent 55%),
+    radial-gradient(ellipse 80% 60% at 50% 110%, rgba(255, 255, 255, 0.06), transparent 55%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='2'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='0.13'/%3E%3C/svg%3E");
+}
+
+/* Light crumpled paper (Skills & Tools sheet in the reference) */
+.paper {
+  background-color: #f4f1ea;
+  background-image:
+    radial-gradient(ellipse 80% 60% at 20% 0%, rgba(0, 0, 0, 0.05), transparent 55%),
+    radial-gradient(ellipse 70% 60% at 90% 100%, rgba(0, 0, 0, 0.06), transparent 55%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)' opacity='0.18'/%3E%3C/svg%3E");
+  color: #141414;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55), inset 0 0 60px rgba(0, 0, 0, 0.06);
+}
+
+/* Outlined display type (marquee brands) */
+.text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(245, 242, 234, 0.75);
+}
+
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+@keyframes float {
+  to { transform: translateY(-12px); }
+}
+@keyframes drift {
+  to { transform: translate(30px, -40px) scale(1.12); }
+}
+@keyframes ping-soft {
+  0% { box-shadow: 0 0 0 0 rgba(61, 220, 196, 0.55); }
+  70% { box-shadow: 0 0 0 10px transparent; }
+  100% { box-shadow: 0 0 0 0 transparent; }
+}
+.ping-soft { animation: ping-soft 2s infinite; }
+
+/* Scroll-reveal */
+.rv {
+  opacity: 0;
+  transform: translateY(34px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.rv.in {
+  opacity: 1;
+  transform: none;
+}
+
+::selection {
+  background: #ffa31a;
+  color: #0a0a0a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .rv { opacity: 1; transform: none; }
+  html { scroll-behavior: auto; }
+}
