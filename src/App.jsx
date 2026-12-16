@@ -35,7 +35,7 @@ const BRANDS = [
 ];
 
 const STATS = [
-  { n: 1083, suffix: "+", label: "Content creators in network" },
+  { n: 2083, suffix: "+", label: "Content creators in network" },
   { n: 18, suffix: "", label: "Projects completed" },
   { n: 2, suffix: "", label: "Ongoing D2C projects" },
   { n: 6, suffix: "", label: "Creator niches" },
