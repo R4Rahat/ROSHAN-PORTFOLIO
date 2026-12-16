@@ -46,7 +46,7 @@ const FACTS = [
   "25 years old",
   "Freelance",
   "Barter & paid campaigns",
-  "Specilized in barter campaigns"
+  "Specialized in barter campaigns"
 ];
 
 const SKILLS = [
