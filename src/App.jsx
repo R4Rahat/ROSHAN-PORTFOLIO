@@ -136,7 +136,7 @@ const PROJECTS = [
 ];
 
 const WHY = [
-  "Access to 1,083+ content creators",
+  "Access to 2,083+ content creators",
   "18 completed projects behind me",
   "2 projects managed right now",
   "Specialist in barter and product awareness campaigns",
@@ -384,7 +384,7 @@ export default function App() {
               </p>
               <p className="mt-4 max-w-[520px] leading-relaxed text-white/55">
                 I help brands build visibility, win customers and scale, by
-                pairing a 1,083+ creator network with performance advertising.
+                pairing a 2,083+ creator network with performance advertising.
               </p>
               <div className="mt-8 flex flex-wrap gap-3.5">
                 <a
@@ -422,7 +422,7 @@ export default function App() {
               </div>
               <ToolBadges className="absolute -top-5 -right-3 max-w-[150px] justify-end" />
               <div className="animate-float absolute top-[16%] -left-4 rounded-2xl border border-white/15 bg-black/75 px-4 py-3 text-sm font-extrabold backdrop-blur-md sm:-left-8">
-                1,083+
+                2,083+
                 <small className="block text-[11px] font-medium text-white/55">
                   creators in network
                 </small>
