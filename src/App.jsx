@@ -599,7 +599,7 @@ export default function App() {
           <div className="mt-16 grid items-center gap-10 lg:grid-cols-2">
             <Reveal>
               <Counter
-                to={1083}
+                to={2083}
                 suffix="+"
                 className="font-display block text-[clamp(4.5rem,11vw,8rem)] leading-none text-gold"
               />
